@@ -1,0 +1,206 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Changing Quote Text */
+.quote-text {
+  margin-bottom: 20px;
+  margin-top: 20px;
+  font-size: 15px;
+  color: #666;
+  font-style: italic;
+  min-height: 22px;
+  transition: opacity 2.5s ease-in-out;
+  color: rgb(18, 148, 157);
+}
+
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Background Image with opacity */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2;
+  z-index: -1;
+}
+
+/* Page control */
+.page { display: none; }
+.page.active { display: block; }
+
+/* Login Page */
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.app-logo {
+  width: 250px;
+  margin-bottom: px;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background: #7b5cff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-container span {
+  color: #7b5cff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #7b5cff, #2ec4b6);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-logo {
+  width: 45px;
+  height: 45px;
+}
+
+header button {
+  background: white;
+  color: #7b5cff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Preferences */
+.preferences {
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.preferences h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.preferences button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #7b5cff, #2ec4b6);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Results */
+.container {
+  padding: 30px;
+}
+
+.container h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 10px 15px;
+}
+.routeBtn{
+ color: #d5d2e4;
+ margin-top: 1px;
+ shape-margin: 5px;
+}

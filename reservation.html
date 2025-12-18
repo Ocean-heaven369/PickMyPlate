@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve Table | PickMyPlate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <h1>PickMyPlate</h1>
+  </div>
+</header>
+
+<section class="preferences">
+  <h2 id="resName"></h2>
+  <p id="resAddress"></p>
+
+  <div class="form-group">
+    <label>Date</label>
+    <input type="date" id="resDate">
+  </div>
+
+  <div class="form-group">
+    <label>Time</label>
+    <input type="time" id="resTime">
+  </div>
+
+  <div class="form-group">
+    <label>Number of People</label>
+    <input type="number" id="resPeople" min="1" max="20">
+  </div>
+
+  <div class="form-group">
+    <label>Seating Preference</label>
+    <select id="seatPref">
+      <option>Any</option>
+      <option>Indoor</option>
+      <option>Outdoor</option>
+      <option>Window Seat</option>
+    </select>
+  </div>
+
+  <button id="confirmResBtn">Confirm Reservation Preference</button>
+
+  <a id="routeBtn" target="_blank" class="route-btn">
+    📍 Get Google Maps Route
+  </a>
+</section>
+
+<script src="reservation.js"></script>
+</body>
+</html>
